@@ -212,3 +212,8 @@ dialog button{min-height:46px;margin:0 4px;padding:8px 16px;font:700 16px Archiv
 }
 @media(max-width:760px) and (max-height:480px){.topo{position:relative}}
 @media(max-width:359px){.topo{gap:10px}.marca{font-size:15px;font-stretch:95%}.abrir-menu{padding-inline:11px}}
+/* Crédito de quem desenvolveu o site */
+.credito{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 32px;padding-top:20px;border-top:1px solid var(--cinza);font-size:16px}
+.credito p{margin:0}
+.credito ul{display:flex;flex-wrap:wrap;gap:0 28px;margin:0;padding:0;list-style:none}
+.credito a{display:inline-block;padding:10px 0}
