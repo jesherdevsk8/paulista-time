@@ -223,3 +223,4 @@ footer{padding-bottom:0}
 .credito svg{flex:none;width:26px;height:26px;fill:none;stroke:var(--ouro);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .credito .ponto{fill:var(--ouro);stroke:none}
 @media(max-width:640px){.credito ul{flex-direction:column}}
+@media(min-width:641px) and (max-width:1100px){.credito{flex-direction:column;align-items:flex-start}}
