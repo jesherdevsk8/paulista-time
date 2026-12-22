@@ -236,7 +236,9 @@ footer{padding-bottom:0}
 .grupos li b{display:block;margin:-7px 0;padding:7px 10px;background:var(--vermelho);color:#fff}
 @media(max-width:800px){.proximo{grid-template-columns:1fr;margin-top:40px}}
 /* Vice de 2025: cartão na largura toda */
-.larga{grid-column:1/-1;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px)}
-.larga img{width:100%;height:auto}
+.larga{grid-column:1/-1;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.com-foto img{width:100%;height:auto}
+.com-foto:not(.larga){align-items:start}
+.larga h3{font-size:clamp(23px,2.4vw,30px)}
 .mais{margin-top:10px;font-size:15px;line-height:1.9}
 @media(max-width:640px){.larga{grid-template-columns:1fr}}
