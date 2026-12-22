@@ -71,14 +71,19 @@ article:target h3{text-decoration:underline;text-decoration-color:var(--vermelho
 .numeros dd{font-size:clamp(48px,8vw,104px);font-weight:900;font-stretch:115%;line-height:1}
 .numeros div:first-child dd{color:var(--ouro)}
 .nota{margin-top:16px;font-size:15px;color:#c4c4c9}
-.fases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:40px}
+.fases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 36px;margin-top:40px}
+.fases>:first-child{grid-column:1/-1}
+.fases>:first-child .jogos{columns:3 270px;column-gap:36px}
+.jogos li{break-inside:avoid}
+.resumo{margin-top:4px;font-size:15px;color:#c4c4c9}
 .jogos{margin-top:12px;border-top:3px solid}
-.jogos a{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:11px 6px;border-bottom:1px solid #3a3a40;text-decoration:none}
+.jogos li>*{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:11px 6px;border-bottom:1px solid #3a3a40;text-decoration:none}
 .jogos a:hover{background:#242428}
 .jogos time{font-size:15px;color:#c4c4c9}
 .jogos span{font-weight:600}
 .jogos small{display:block;font-size:14px;font-weight:400;color:#c4c4c9}
 .jogos b{font-size:21px;white-space:nowrap;text-align:right}
+.jogos a i::after{content:" ↗";content:" ↗" / ""}
 .jogos i{grid-column:3;font-style:normal;font-size:13px;text-align:right;color:#c4c4c9}
 .v b{color:#fff}.jogos li:not(.v) b{color:#a9a9af}
 .final a,.final a:hover{background:var(--ouro);color:#000;border:0}
