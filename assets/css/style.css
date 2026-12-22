@@ -224,6 +224,17 @@ footer{padding-bottom:0}
 .credito .ponto{fill:var(--ouro);stroke:none}
 @media(max-width:640px){.credito ul{flex-direction:column}}
 @media(min-width:641px) and (max-width:1100px){.credito{flex-direction:column;align-items:flex-start}}
+/* Próximo campeonato, em destaque */
+.proximo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:56px}
+.proximo>img{width:100%;max-width:560px;height:auto}
+.proximo h3{font-size:clamp(26px,3vw,38px)}
+.proximo p{margin-top:12px}
+.grupos{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px}
+.grupos h4{margin:0;padding-bottom:8px;font-size:19px;border-bottom:3px solid}
+.grupos ul{margin:0;padding:0;list-style:none}
+.grupos li{padding:7px 0;border-bottom:1px solid #b9b9be;line-height:1.3}
+.grupos li b{display:block;margin:-7px 0;padding:7px 10px;background:var(--vermelho);color:#fff}
+@media(max-width:800px){.proximo{grid-template-columns:1fr;margin-top:40px}}
 /* Vice de 2025: cartão na largura toda */
 .larga{grid-column:1/-1;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px)}
 .larga img{width:100%;height:auto}
