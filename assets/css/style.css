@@ -145,7 +145,7 @@ dialog img{width:100%;height:100%;object-fit:contain}
 dialog p{text-align:center}
 dialog button{min-height:46px;margin:0 4px;padding:8px 16px;font:700 16px Archivo,Arial,sans-serif;background:#fff;color:#000;border:0;cursor:pointer}
 
-@media(max-width:1000px){
+@media(max-width:1080px){
   .topo{height:auto;flex-wrap:wrap;gap:0;padding-top:8px}
   .topo nav{width:100%;margin:0 -8px}
   .topo nav a{padding:11px 10px}
@@ -190,12 +190,12 @@ dialog button{min-height:46px;margin:0 4px;padding:8px 16px;font:700 16px Archiv
   .placar{gap:4px 10px;font-size:17px}
   .placar b{font-size:42px}
 }
-@media(min-width:641px) and (max-width:1000px){.funciona dl div{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+@media(min-width:641px) and (max-width:1080px){.funciona dl div{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
 /* Celular deitado: o menu rola junto para sobrar tela */
 @media(max-height:480px){.topo{position:static}html{scroll-padding-top:12px}}
 /* Menu do celular: botão que abre a lista de seções */
 .abrir-menu,.chave-menu,.txt-fechar{display:none}
-@media(max-width:760px){
+@media(max-width:860px){
   html{scroll-padding-top:76px}
   .topo{flex-wrap:nowrap;height:60px;padding-top:0}
   .abrir-menu{display:flex;align-items:center;gap:10px;min-height:44px;margin-left:auto;padding:8px 14px;font:700 16px Archivo,Arial,sans-serif;background:var(--preto);color:#fff;border:0;cursor:pointer;-webkit-user-select:none;user-select:none;touch-action:manipulation}
@@ -210,7 +210,7 @@ dialog button{min-height:46px;margin:0 4px;padding:8px 16px;font:700 16px Archiv
   .chave-menu:checked~nav{display:block}
   .topo nav a{display:block;padding:15px max(4vw,16px);font-size:19px;font-weight:700;border-top:1px solid var(--cinza)}
 }
-@media(max-width:760px) and (max-height:480px){.topo{position:relative}}
+@media(max-width:860px) and (max-height:480px){.topo{position:relative}}
 @media(max-width:359px){.topo{gap:10px}.marca{font-size:15px;font-stretch:95%}.abrir-menu{padding-inline:11px}}
 /* Crédito de quem desenvolveu o site: faixa preta de ponta a ponta */
 footer{padding-bottom:0}
@@ -224,3 +224,8 @@ footer{padding-bottom:0}
 .credito .ponto{fill:var(--ouro);stroke:none}
 @media(max-width:640px){.credito ul{flex-direction:column}}
 @media(min-width:641px) and (max-width:1100px){.credito{flex-direction:column;align-items:flex-start}}
+/* Vice de 2025: cartão na largura toda */
+.larga{grid-column:1/-1;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px)}
+.larga img{width:100%;height:auto}
+.mais{margin-top:10px;font-size:15px;line-height:1.9}
+@media(max-width:640px){.larga{grid-template-columns:1fr}}
