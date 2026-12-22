@@ -1,0 +1,165 @@
+:root{color-scheme:light;--preto:#0b0b0c;--branco:#fff;--vermelho:#d90d1e;--ouro:#f5c518;--cinza:#d6d6d9;
+  --listras:repeating-linear-gradient(135deg,var(--preto) 0 34px,var(--branco) 34px 68px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--preto);color:var(--branco);font:17px/1.55 Archivo,"Arial",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2{font-weight:900;font-stretch:118%;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(33px,4.6vw,60px)}
+h2{font-size:clamp(28px,3.6vw,46px);max-width:22ch}
+h3{font-size:22px;font-weight:800;line-height:1.2}
+p{max-width:66ch}
+.pular{position:absolute;left:-999px;z-index:20;background:#fff;color:#000;padding:12px}
+.pular:focus{left:8px;top:8px}
+
+.topo{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:24px;padding:0 max(4vw,16px);height:60px;background:var(--branco);color:var(--preto);border-bottom:4px solid var(--vermelho)}
+.marca{display:flex;align-items:center;gap:10px;font-weight:900;font-stretch:115%;text-decoration:none;white-space:nowrap}
+.topo nav{display:flex;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.topo nav a{flex:none;padding:16px 11px;font-size:15px;font-weight:600;text-decoration:none}
+.topo nav a:hover{color:var(--vermelho)}
+
+.capa{background:var(--branco);color:var(--preto)}
+.capa-texto{position:relative;display:grid;grid-template-columns:minmax(150px,290px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding:clamp(28px,4vw,52px) max(5vw,16px);overflow:hidden;max-width:1340px;margin:auto}
+.capa-texto p{margin-top:16px;font-size:18px}
+.escudo{width:100%}
+.capa-foto{width:100%;max-height:82vh;object-fit:cover;object-position:50% 62%;border-top:26px solid;border-image:var(--listras) 26}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.botao{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;background:var(--vermelho);color:#fff;font-size:16px;font-weight:700;text-decoration:none;border:2px solid var(--vermelho)}
+.botao:hover{background:var(--preto);border-color:var(--preto)}
+.vazado{background:none;color:var(--preto);border-color:var(--preto)}
+.vazado:hover{color:#fff}
+
+.faixa{padding:clamp(48px,7vw,96px) max(5vw,16px,calc((100vw - 1240px)/2))}
+.clara{background:var(--branco);color:var(--preto)}
+.intro{margin-top:14px;font-size:19px}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:12px}
+.links a{display:inline-block;padding:8px 0;font-weight:700;text-decoration-color:var(--vermelho);text-decoration-thickness:3px}
+
+.conquistas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.conquistas article{background:#1b1b1e;padding:28px}
+.conquistas h3{margin:12px 0 8px}
+.principal{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--branco)!important;color:var(--preto)}
+.principal h3{font-size:clamp(26px,3vw,38px);font-weight:900;font-stretch:112%}
+.selo{display:inline-block;background:var(--ouro);color:#000;font-weight:800;padding:4px 12px}
+.prata{background:var(--cinza)}
+.placar{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin:8px 0 14px;font-size:20px;font-weight:700}
+.placar b{font-size:clamp(46px,7vw,84px);font-weight:900;line-height:1;color:var(--vermelho);white-space:nowrap}
+.com-foto{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:22px;align-items:center}
+.com-foto img{height:100%;object-fit:cover}
+
+.indice{margin-top:32px;border-top:3px solid}
+.indice a{display:grid;grid-template-columns:minmax(0,1fr) 180px 160px;gap:4px 20px;align-items:center;padding:15px 8px;border-bottom:1px solid #b9b9be;text-decoration:none}
+.indice b{font-size:19px}
+.indice em{font-style:normal;font-weight:700;justify-self:end}
+.indice .ouro{background:var(--ouro);padding:2px 12px}
+.indice a:hover{background:var(--preto);color:#fff}
+.indice a:hover .ouro{color:#000}
+.torneios{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:44px 28px;margin-top:56px}
+.torneios article{grid-column:span 2}
+.torneios article:nth-child(-n+2){grid-column:span 3}
+.torneios img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;margin-bottom:16px}
+.torneios article:nth-child(-n+2) img{aspect-ratio:3/2;object-position:50% 25%}
+.torneios p{margin-top:8px}
+article:target h3{text-decoration:underline;text-decoration-color:var(--vermelho);text-decoration-thickness:5px}
+
+.numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:30px}
+.numeros div{display:flex;flex-direction:column-reverse}
+.numeros dd{font-size:clamp(48px,8vw,104px);font-weight:900;font-stretch:115%;line-height:1}
+.numeros div:first-child dd{color:var(--ouro)}
+.nota{margin-top:16px;font-size:15px;color:#c4c4c9}
+.fases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:40px}
+.jogos{margin-top:12px;border-top:3px solid}
+.jogos a{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:11px 6px;border-bottom:1px solid #3a3a40;text-decoration:none}
+.jogos a:hover{background:#242428}
+.jogos time{font-size:15px;color:#c4c4c9}
+.jogos span{font-weight:600}
+.jogos small{display:block;font-size:14px;font-weight:400;color:#c4c4c9}
+.jogos b{font-size:21px;white-space:nowrap;text-align:right}
+.jogos i{grid-column:3;font-style:normal;font-size:13px;text-align:right;color:#c4c4c9}
+.v b{color:#fff}.jogos li:not(.v) b{color:#a9a9af}
+.final a,.final a:hover{background:var(--ouro);color:#000;border:0}
+.final a *,.final.v b{color:#000}
+
+.vermelha{background:var(--vermelho)}
+.social-topo{display:grid;grid-template-columns:minmax(120px,230px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.social-topo p{margin-top:16px;font-size:20px}
+.ficha{display:grid;grid-template-columns:2fr 3fr 4fr;margin-top:40px;background:var(--branco);color:var(--preto)}
+.ficha div{padding:24px}
+.ficha div+div{border-left:1px solid var(--cinza)}
+.ficha dt{font-size:15px}
+.ficha dd{font-size:21px;font-weight:800;line-height:1.25}
+.ficha a{display:inline-block;padding:8px 0;font-size:16px}
+.objetivos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;margin-top:40px}
+.objetivos p{margin-top:8px;font-size:16px}
+.objetivos h3{font-size:19px}
+.social-base{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:52px}
+.social-base h3{font-size:26px}
+.social-base p{margin:10px 0 26px}
+.vermelha .botao{background:var(--preto);border-color:var(--preto)}
+.vermelha .botao:hover{background:#fff;color:#000;border-color:#fff}
+
+.clube{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,72px);align-items:center}
+.clube p{margin-top:16px;font-size:19px}
+.clube h3{margin:34px 0 14px}
+.categorias{display:flex;flex-wrap:wrap;gap:10px}
+.categorias li{background:var(--branco);color:var(--preto);font-weight:800;font-size:19px;padding:8px 16px}
+.uniformes{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:620px}
+figcaption{margin-top:6px;font-size:15px}
+.pantera{width:100%}
+
+.galeria{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;gap:10px;margin-top:32px}
+.galeria a{position:relative;aspect-ratio:1;overflow:hidden}
+.galeria .larga{grid-column:span 2;aspect-ratio:auto}
+.galeria img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.galeria .larga img{position:absolute;inset:0}
+.galeria img[src*="jogo-5"]{object-position:50% 0}
+.galeria a:hover img{opacity:.85}
+
+.parceiros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin-top:28px}
+.parceiros li{padding:16px 0;border-top:1px solid #4a4a50;font-size:20px;font-weight:700}
+
+footer{display:grid;grid-template-columns:minmax(90px,150px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;background:var(--branco);color:var(--preto);padding:52px max(5vw,16px,calc((100vw - 1240px)/2));border-top:26px solid;border-image:var(--listras) 26}
+.redes{display:flex;flex-wrap:wrap;gap:12px 36px;margin:20px 0}
+.redes a{text-decoration:none}
+.redes b{display:block;font-size:22px;color:var(--vermelho);text-decoration:underline}
+
+dialog{width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:16px;border:0;background:#0b0b0cf5;color:#fff}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto auto;gap:12px;justify-items:center}
+dialog img{width:100%;height:100%;object-fit:contain}
+dialog p{text-align:center}
+dialog button{min-height:46px;margin:0 4px;padding:8px 16px;font:700 16px Archivo,Arial,sans-serif;background:#fff;color:#000;border:0;cursor:pointer}
+
+@media(max-width:1000px){
+  .topo{height:auto;flex-wrap:wrap;gap:0;padding-top:8px}
+  .topo nav{width:100%;margin:0 -8px}
+  .topo nav a{padding:11px 10px}
+  html{scroll-padding-top:116px}
+  .fases{grid-template-columns:1fr}
+  .objetivos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .parceiros{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .conquistas{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .capa-texto{grid-template-columns:1fr;padding-block:22px 28px}
+  .escudo{width:150px}
+  .capa-foto{height:58vw;border-top-width:18px}
+  .principal,.social-topo,.ficha,.objetivos,.social-base,.clube{grid-template-columns:1fr}
+  .conquistas article{padding:20px}
+  .social-topo img{width:140px}
+  .ficha div+div{border-left:0;border-top:1px solid var(--cinza)}
+  .social-base img{max-width:240px}
+  .numeros{grid-template-columns:1fr 1fr}
+  .indice a{grid-template-columns:minmax(0,1fr) auto}
+  .indice b{grid-column:1/-1}
+  .torneios{grid-template-columns:1fr;gap:40px}
+  .torneios article,.torneios article:nth-child(-n+2){grid-column:auto}
+  .galeria{grid-template-columns:1fr 1fr}
+  .galeria .larga{aspect-ratio:3/2}
+  .com-foto{grid-template-columns:1fr}
+  .parceiros li{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
