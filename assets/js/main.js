@@ -26,3 +26,21 @@
     if (e.key === 'ArrowRight') mostrar(atual + 1);
   });
 }
+
+// Menu do celular
+{
+  const botao = document.querySelector('.abrir-menu');
+  const menu = document.querySelector('#menu');
+  const abrir = sim => {
+    menu.classList.toggle('aberto', sim);
+    botao.setAttribute('aria-expanded', sim);
+    botao.lastChild.textContent = sim ? 'Fechar' : 'Menu';
+  };
+  botao.addEventListener('click', () => abrir(!menu.classList.contains('aberto')));
+  document.addEventListener('click', e => {
+    if (e.target.closest('#menu a') || !e.target.closest('.topo')) abrir(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.classList.contains('aberto')) { abrir(false); botao.focus(); }
+  });
+}
