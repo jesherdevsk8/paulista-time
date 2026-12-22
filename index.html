@@ -16,14 +16,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=2">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
   <a class="marca" href="#inicio"><img src="assets/img/escudo.webp" alt="" width="34" height="42"><span>Paulista Time</span></a>
-  <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu"><span></span>Menu</button>
+  <input class="chave-menu" type="checkbox" id="chave-menu" aria-label="Abrir ou fechar o menu">
+  <label class="abrir-menu" for="chave-menu"><i></i><span class="txt-abrir">Menu</span><span class="txt-fechar">Fechar</span></label>
   <nav id="menu" aria-label="Seções">
     <a href="#titulos">Títulos</a>
     <a href="#campeonatos">Campeonatos</a>
@@ -305,6 +306,6 @@
   <p></p>
   <div><button type="button" data-ir="-1">Anterior</button><button type="button" data-ir="1">Próxima</button><button type="button" data-fechar>Fechar</button></div>
 </dialog>
-<script src="assets/js/main.js?v=2"></script>
+<script src="assets/js/main.js?v=3"></script>
 </body>
 </html>

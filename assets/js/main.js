@@ -27,20 +27,11 @@
   });
 }
 
-// Menu do celular
+// Menu do celular: abre e fecha só com HTML e CSS. Aqui, apenas fecha ao escolher uma seção, tocar fora ou apertar Esc.
 {
-  const botao = document.querySelector('.abrir-menu');
-  const menu = document.querySelector('#menu');
-  const abrir = sim => {
-    menu.classList.toggle('aberto', sim);
-    botao.setAttribute('aria-expanded', sim);
-    botao.lastChild.textContent = sim ? 'Fechar' : 'Menu';
-  };
-  botao.addEventListener('click', () => abrir(!menu.classList.contains('aberto')));
+  const chave = document.querySelector('#chave-menu');
   document.addEventListener('click', e => {
-    if (e.target.closest('#menu a') || !e.target.closest('.topo')) abrir(false);
+    if (e.target.closest('#menu a') || !e.target.closest('.topo')) chave.checked = false;
   });
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && menu.classList.contains('aberto')) { abrir(false); botao.focus(); }
-  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') chave.checked = false; });
 }

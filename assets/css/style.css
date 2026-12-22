@@ -194,16 +194,20 @@ dialog button{min-height:46px;margin:0 4px;padding:8px 16px;font:700 16px Archiv
 /* Celular deitado: o menu rola junto para sobrar tela */
 @media(max-height:480px){.topo{position:static}html{scroll-padding-top:12px}}
 /* Menu do celular: botão que abre a lista de seções */
-.abrir-menu{display:none}
+.abrir-menu,.chave-menu,.txt-fechar{display:none}
 @media(max-width:760px){
   html{scroll-padding-top:76px}
   .topo{flex-wrap:nowrap;height:60px;padding-top:0}
-  .abrir-menu{display:flex;align-items:center;gap:10px;min-height:44px;margin-left:auto;padding:8px 14px;font:700 16px Archivo,Arial,sans-serif;background:var(--preto);color:#fff;border:0;cursor:pointer}
-  .abrir-menu span{width:20px;height:14px;border-block:3px solid;background:linear-gradient(currentColor 0 0) center/100% 3px no-repeat}
-  .abrir-menu[aria-expanded=true]{background:var(--vermelho)}
-  .abrir-menu[aria-expanded=true] span{height:20px;border:0;background:linear-gradient(currentColor 0 0) center/100% 3px no-repeat,linear-gradient(currentColor 0 0) center/3px 100% no-repeat;transform:rotate(45deg)}
+  .abrir-menu{display:flex;align-items:center;gap:10px;min-height:44px;margin-left:auto;padding:8px 14px;font:700 16px Archivo,Arial,sans-serif;background:var(--preto);color:#fff;border:0;cursor:pointer;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+  .chave-menu{display:block;position:absolute;right:20px;top:20px;width:1px;height:1px;margin:0;opacity:0}
+  .chave-menu:focus-visible+.abrir-menu{outline:3px solid var(--ouro);outline-offset:2px}
+  .chave-menu:checked+.abrir-menu .txt-abrir{display:none}
+  .chave-menu:checked+.abrir-menu .txt-fechar{display:inline}
+  .abrir-menu i{width:20px;height:14px;border-block:3px solid;background:linear-gradient(currentColor 0 0) center/100% 3px no-repeat}
+  .chave-menu:checked+.abrir-menu{background:var(--vermelho)}
+  .chave-menu:checked+.abrir-menu i{height:20px;border:0;background:linear-gradient(currentColor 0 0) center/100% 3px no-repeat,linear-gradient(currentColor 0 0) center/3px 100% no-repeat;transform:rotate(45deg)}
   .topo nav{display:none;position:absolute;top:100%;left:0;right:0;width:auto;margin:0;max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow:auto;background:var(--branco);border-bottom:4px solid var(--vermelho);box-shadow:0 14px 24px #0006}
-  .topo nav.aberto{display:block}
+  .chave-menu:checked~nav{display:block}
   .topo nav a{display:block;padding:15px max(4vw,16px);font-size:19px;font-weight:700;border-top:1px solid var(--cinza)}
 }
 @media(max-width:760px) and (max-height:480px){.topo{position:relative}}
