@@ -247,3 +247,7 @@ footer{padding-bottom:0}
 .larga h3{font-size:clamp(23px,2.4vw,30px)}
 .mais{margin-top:10px;font-size:15px;line-height:1.9}
 @media(max-width:640px){.larga{grid-template-columns:1fr}}
+/* Títulos com mais fotos: miniaturas que abrem no visor */
+.galeria.mini{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:auto!important;gap:8px;margin-top:18px;max-width:420px}
+.galeria.mini a{aspect-ratio:1!important}
+.larga .galeria.mini img{width:100%;height:100%}
