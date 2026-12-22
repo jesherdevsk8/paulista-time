@@ -251,3 +251,8 @@ footer{padding-bottom:0}
 .galeria.mini{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:auto!important;gap:8px;margin-top:18px;max-width:420px}
 .galeria.mini a{aspect-ratio:1!important}
 .larga .galeria.mini img{width:100%;height:100%}
+/* Campanha: curiosidades do título */
+.destaques{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 20px;margin-top:30px}
+.destaques li{padding-top:12px;border-top:3px solid var(--ouro);font-size:16px;line-height:1.4;color:#c4c4c9}
+.destaques b{display:block;font-size:22px;color:#fff}
+@media(max-width:860px){.destaques{grid-template-columns:1fr 1fr}}
