@@ -93,9 +93,13 @@ article:target h3{text-decoration:underline;text-decoration-color:var(--vermelho
 .ficha dt{font-size:15px}
 .ficha dd{font-size:21px;font-weight:800;line-height:1.25}
 .ficha a{display:inline-block;padding:8px 0;font-size:16px}
-.objetivos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;margin-top:40px}
+.objetivos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px}
 .objetivos p{margin-top:8px;font-size:16px}
 .objetivos h3{font-size:19px}
+.funciona{margin-top:48px;padding:clamp(20px,3vw,36px);background:var(--preto)}
+.funciona h3{font-size:26px;margin-bottom:14px}
+.funciona dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:4px 28px;padding:14px 0;border-top:1px solid #4a4a50}
+.funciona dt{font-weight:800}
 .social-base{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:52px}
 .social-base h3{font-size:26px}
 .social-base p{margin:10px 0 26px}
@@ -147,7 +151,7 @@ dialog button{min-height:46px;margin:0 4px;padding:8px 16px;font:700 16px Archiv
   .capa-texto{grid-template-columns:1fr;padding-block:22px 28px}
   .escudo{width:150px}
   .capa-foto{height:58vw;border-top-width:18px}
-  .principal,.social-topo,.ficha,.objetivos,.social-base,.clube{grid-template-columns:1fr}
+  .funciona dl div,.principal,.social-topo,.ficha,.objetivos,.social-base,.clube{grid-template-columns:1fr}
   .conquistas article{padding:20px}
   .social-topo img{width:140px}
   .ficha div+div{border-left:0;border-top:1px solid var(--cinza)}
